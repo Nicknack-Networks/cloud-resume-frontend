@@ -1,0 +1,25 @@
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+
+# Secrets — NEVER commit AWS credentials
+.env
+.env.*
+*.pem
+credentials
+aws-credentials*
+.aws/
+
+# Python (backend, later steps)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# AWS SAM (later steps)
+.aws-sam/
